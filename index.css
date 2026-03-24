@@ -1,0 +1,103 @@
+/* Global Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f7f7f7;
+    color: #333;
+}
+
+header {
+    background-color: #ff4d4d;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+main {
+    max-width: 900px;
+    margin: 10px auto;
+    padding: 0 10px;
+}
+
+/* Section Styling */
+section {
+    margin-bottom: 20px;
+    background-color: white;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+h1, h2 {
+    font-size: 1.5em;
+    text-align: center;
+}
+
+/* Menu & Cart Items */
+.menu-item, .cart-item {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin: 10px 0;
+    align-items: center;
+}
+
+.menu-item button, .cart-item button {
+    margin-top: 5px;
+    width: 100%;
+}
+
+/* Buttons */
+button {
+    background-color: #ff4d4d;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #e60000;
+}
+
+/* Inputs */
+input {
+    display: block;
+    margin: 10px 0 15px 0;
+    padding: 8px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Mobile Media Queries */
+@media (max-width: 480px) {
+    nav ul {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .menu-item, .cart-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .menu-item button, .cart-item button {
+        width: 100%;
+    }
+    
+}
